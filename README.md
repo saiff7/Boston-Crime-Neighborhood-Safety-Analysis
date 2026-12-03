@@ -1,5 +1,7 @@
 # Boston Safety Map — Gesture-Controlled Crime & Traffic Risk Visualizer
 
+**Boston's crime and crash data sits in raw open-data tables most residents never read. This hackathon project turns 262K crime reports and 42K Vision Zero crash records into a 0–100 safety score per police district and an interactive map you zoom with hand gestures.**
+
 Built at the **Cursor Boston × PyData Hackathon**, hosted at Moderna HQ (May 13, 2026).
 
 An interactive, dark-themed Folium map of Boston that overlays crime density, Vision Zero
